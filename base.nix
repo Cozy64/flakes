@@ -17,6 +17,7 @@ in
       #(ciscoPacketTracer9.overrideAttrs (old: { src = /home/cozy/packettracer/CiscoPacketTracer_900_Ubuntu_64bit.deb; }))
       #(ciscoPacketTracer9.override { packetTracerSource = /home/cozy/packettracer/CiscoPacketTracer_900_Ubuntu_64bit.deb; })
       #aseprite
+      bubblewrap
       upower-notify
       firefox-bin
       #vscode-fhs
@@ -452,6 +453,7 @@ systemd.sleep.settings.Sleep = {
 
     #firefox.enable = true;
     seahorse.enable = true; #displays gnome keystring data
+    thunderbird.enable = true;
     #gnupg.agent = {
     #  enable = true;
     #  enableSSHSupport = true;
