@@ -188,13 +188,11 @@
     nix-ld = {
 			enable = true;
 			libraries = with pkgs; [
-				#stdenv.cc.cc.lib
-				#stdenv.cc.cc
+				stdenv.cc.cc.lib
         hwloc
         libuv
         openssl
 				pkg-config
-				gcc
 				gnumake
 				glibc
 				glib
@@ -218,7 +216,6 @@
 				dbus
 				libGL
 				vulkan-loader
-				vulkan-tools
 				fontconfig
 				libdecor
 				speechd

@@ -282,7 +282,7 @@ PanelWindow {
             Text {
                 id: separatorText
 
-                anchors.left: titleText.left
+                anchors.left: titleText.right
                 text: "                    "
                 color: "white"
                 font.pixelSize: 13

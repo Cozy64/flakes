@@ -12,6 +12,7 @@
       package = pkgs.ollama-vulkan;
       environmentVariables = {
         OLLAMA_IGPU_ENABLE = "1";
+        OLLAMA_VULKAN = "1";
     };
 
 

@@ -8,10 +8,8 @@
     nix-ld = {
 			enable = true;
 			libraries = with pkgs; [
-				#stdenv.cc.cc.lib
-				#stdenv.cc.cc
+				stdenv.cc.cc.lib
         openssl
-				gcc
         cmake
 				gnumake
 				glibc
@@ -36,7 +34,6 @@
 				dbus
 				libGL
 				vulkan-loader
-				vulkan-tools
 				fontconfig
 				libdecor
 				speechd

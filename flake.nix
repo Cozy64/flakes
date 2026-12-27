@@ -58,7 +58,8 @@ description = "Cozy's System";
         specialArgs = { inherit unstablePkgs inputs gitPkgs stablePkgs ; };
         modules = [
           home-manager.nixosModules.default
-          lanzaboote.nixosModules.lanzaboote
+          # Enable together with ./lanzaboote.nix after running `sbctl create-keys` and enrolling Secure Boot keys
+          #lanzaboote.nixosModules.lanzaboote
           nix-flatpak.nixosModules.nix-flatpak
           chaotic.nixosModules.default 
           /etc/nixos/hardware-configuration.nix
@@ -84,15 +85,20 @@ description = "Cozy's System";
           ./modules/hyprland.nix
           #./modules/niri.nix
           ./modules/steam.nix
+          ./modules/scx.nix
           ./modules/bluetooth.nix
           ./modules/ly.nix
-          #./modules/zram.nix
+          ./modules/zram.nix
           #./modules/printing.nix
 
           ({ pkgs, ... }: {
 
 
             networking.hostName = "sky";
+            # Prevent RTL8851BE Wi-Fi from entering unrecoverable D3cold on suspend without disabling PCIe PM globally
+            systemd.tmpfiles.rules = [
+              "w /sys/bus/pci/devices/0000:02:00.0/d3cold_allowed - - - - 0"
+            ];
             environment.systemPackages = [
 
             ];
@@ -111,7 +117,7 @@ description = "Cozy's System";
 
       rust = nixpkgs.lib.nixosSystem {
         inherit system;
-        specialArgs = { inherit gitPkgs inputs; };
+        specialArgs = { inherit unstablePkgs inputs gitPkgs stablePkgs; };
         modules = [
           home-manager.nixosModules.default
           chaotic.nixosModules.default 
@@ -130,6 +136,7 @@ description = "Cozy's System";
           ./modules/amd/tlp.nix
           ./modules/fonts.nix
           ./modules/hyprland.nix
+          ./modules/scx.nix
           ./modules/ly.nix
           ./modules/bluetooth.nix
           ./modules/zram.nix

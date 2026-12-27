@@ -15,6 +15,8 @@
 		};
    };
 
+  services.thermald.enable = true;
+
 
 
 

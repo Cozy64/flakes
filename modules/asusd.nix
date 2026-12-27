@@ -1,10 +1,10 @@
-{pkgs, gitPkgs, ...}:
+{pkgs, ...}:
 {
   services = {
     
     asusd = {
       enable = true;
-			package = gitPkgs.asusctl;
+			package = pkgs.asusctl;
 		};
   };
 }

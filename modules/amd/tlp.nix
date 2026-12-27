@@ -57,15 +57,6 @@
 			  CPU_BOOST_ON_BAT=0;
 			  CPU_BOOST_ON_SAV=0;
 
-			  RADEON_DPM_PERF_LEVEL_ON_AC="auto"; #this shit nerfs my suspend on high
-			  RADEON_DPM_PERF_LEVEL_ON_BAT="low";
-			  RADEON_DPM_PERF_LEVEL_ON_SAV="low";
-			  RADEON_DPM_STATE_ON_AC="performance"; 
-			  RADEON_DPM_STATE_ON_BAT="battery";
-			  RADEON_DPM_STATE_ON_SAV="battery";
-			  RADEON_POWER_PROFILE_ON_AC="high";
-			  RADEON_POWER_PROFILE_ON_BAT="low";
-			  RADEON_POWER_PROFILE_ON_SAV="low";
 			  AMDGPU_ABM_LEVEL_ON_AC=0; 
 	 		  AMDGPU_ABM_LEVEL_ON_BAT=0; #setting to 3 makes my screen look ugly as fuck
 	 		  AMDGPU_ABM_LEVEL_ON_SAV=0; 

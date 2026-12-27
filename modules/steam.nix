@@ -1,6 +1,8 @@
 {pkgs, ...}:
 {
 
+  boot.kernelModules = [ "ntsync" ];
+
   programs = {
 
     gamemode.enable = true;
@@ -13,7 +15,7 @@
 			gamescopeSession.enable = true;
       extraCompatPackages = with pkgs; [
         proton-ge-bin
-        proton-cachyos
+        proton-cachyos-bin_edge
 
       ];
 

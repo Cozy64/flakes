@@ -31,7 +31,6 @@ in
       trash-cli
       jq
       cliphist
-      polkit_gnome
       protontricks
       gitkraken
       libsecret
@@ -86,7 +85,6 @@ in
       wl-clicker
       patchelf
       bc
-      rocmPackages.rocminfo
       kdePackages.kcalc
       #kdePackages.kdenlive
       conda
@@ -171,7 +169,7 @@ in
       bluez-tools
       p7zip
       winetricks
-      ffmpeg_6-full
+      ffmpeg-full
       nix-index
       killall
       zip
@@ -200,8 +198,6 @@ in
 		PATH="$HOME/.cargo/bin:$HOME/.local/bin:$HOME/.deno/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$HOME/.pub-cache/bin:$HOME/.npm-global/bin:$PATH";
     #GSETTINGS_SCHEMA_DIR="${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}/glib-2.0/schemas";
 	  #LD_LIBRARY_PATH = lib.mkForce"$NIX_LD_LIBRARY_PATH:$LD_LIBRARY_PATH";	
-		XDG_RUNTIME_DIR = "/run/user/$UID";
-    LIBVA_DRIVER_NAME = "iHD";
 		#NIXOS_OZONE_WL="1";
 		#AMD_VULKAN_ICD = "RADV";
 		#PKG_CONFIG_PATH = "${pkgs.openssl.dev}/lib/pkgconfig:${pkgs.hidapi}/lib/pkgconfig";
@@ -300,7 +296,7 @@ in
 	xdg = {
     portal = {
       enable = true;
-      wlr.enable = true;
+      extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
       xdgOpenUsePortal = true;
 
     };
@@ -333,7 +329,6 @@ in
 
   nixpkgs.config = {
     allowUnfree = true; 
-    allowInsecure = true; 
     #allowBroken = true; 
 	  #allowUnsupportedSystem = true;
     permittedInsecurePackages = [
