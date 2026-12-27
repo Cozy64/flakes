@@ -17,10 +17,13 @@ in
       #(ciscoPacketTracer9.overrideAttrs (old: { src = /home/cozy/packettracer/CiscoPacketTracer_900_Ubuntu_64bit.deb; }))
       #(ciscoPacketTracer9.override { packetTracerSource = /home/cozy/packettracer/CiscoPacketTracer_900_Ubuntu_64bit.deb; })
       #aseprite
+      nvtop
+      antigravity-cli
+      zed-editor-fhs
       bubblewrap
       upower-notify
       firefox-bin
-      #vscode-fhs
+      vscode-fhs
       xxd
       expect
       #solana-cli
@@ -43,7 +46,7 @@ in
       warehouse
       github-desktop
       flutter
-      wechat
+      #wechat
       fuzzel
       quickshell
       usbutils
@@ -76,7 +79,6 @@ in
       nixd
       nixos-anywhere
       rust-analyzer
-      proton-vpn
       sbt-with-scala-native
       gtk3
       auto-cpufreq
@@ -134,7 +136,6 @@ in
       qbittorrent
       nixd
       nnn
-      discord
       sqlitebrowser
       wireshark
       krita
@@ -321,6 +322,8 @@ in
           "image/webp" = ["imv.desktop"];
           "image/svg+xml" = ["imv.desktop"];
           "image/jpeg" = ["imv.desktop"];
+          "video/mp4" = "vlc.desktop";
+          "video/x-matroska" = "vlc.desktop";
           "application/zip" = "org.gnome.FileRoller.desktop";
           "application/x-tar" = "org.gnome.FileRoller.desktop";
           "application/x-gzip" = "org.gnome.FileRoller.desktop";

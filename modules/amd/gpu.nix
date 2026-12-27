@@ -1,7 +1,6 @@
 { pkgs,... }:
 {
 	environment.systemPackages = with pkgs; [
-    nvtopPackages.amd
 		rocmPackages.rocminfo
     btop-rocm
 		
