@@ -48,7 +48,6 @@ description = "Cozy's System";
       stablePkgs = import stablepkgs { inherit system; };
       unstablePkgs = import unstablepkgs { inherit system; };
       gitPkgs = import gitpkgs { inherit system; };
-      localpkgs = import gitpkgs { inherit system; };
     in 
   {
 
@@ -66,6 +65,7 @@ description = "Cozy's System";
           ./base.nix
           ./home-manager.nix
           ./modules/flatpak.nix
+          ./modules/pipewire.nix
           ./modules/ollama.nix
           ./modules/intel/boot.nix
           ./modules/intel/cpu.nix
@@ -121,6 +121,7 @@ description = "Cozy's System";
           ./modules/amd/boot.nix
           ./modules/amd/cpu.nix
           ./modules/amd/gpu.nix
+          ./modules/pipewire.nix
           ./modules/disable/lidonsleep.nix
           ./modules/alias.nix
           ./modules/ssh.nix
@@ -192,9 +193,9 @@ description = "Cozy's System";
           #disko.nixosModules.disko
           #./partitioning/disko-efi.nix
           ./minimal.nix
-          ./intel-boot.nix
-          ./modules/intelcpu.nix
-          ./modules/intelgpu.nix
+          ./modules/intel/boot.nix
+          ./modules/intel/cpu.nix
+          ./modules/intel/gpu.nix
           ./modules/alias.nix
           ./modules/fhs.nix
           ./modules/swapfile20.nix
@@ -227,6 +228,7 @@ description = "Cozy's System";
       #    ./modules/amdcpu.nix
       #    ./modules/amdgpu.nix
       #    ./modules/swapfile20.nix
+      #    ./modules/pipewire.nix
       #    ./modules/alias.nix
       #    ./modules/tlp-amd.nix
       #    ./modules/docker.nix

@@ -1,4 +1,4 @@
-{oldPkgs, ...}:
+{ ... }:
 {
   services = {
     

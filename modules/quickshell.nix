@@ -1,7 +1,6 @@
-{...}:
+{ pkgs, ... }:
 {
-  environment.systemPackages = {
-    quickshell.packages.<system>.default
-
-  };
+  environment.systemPackages = with pkgs; [
+    quickshell
+  ];
 }

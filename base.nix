@@ -108,7 +108,6 @@ in
       hyprpaper
       selectdefaultapplication
       #tradingview
-      gitkraken
       php
       blender
       prismlauncher
@@ -134,7 +133,6 @@ in
       rofi
       rofimoji
       qbittorrent
-      nixd
       nnn
       sqlitebrowser
       wireshark
@@ -149,7 +147,6 @@ in
       pulsemixer
       telegram-desktop
       imv
-      conda
       obs-studio
       teams-for-linux
       btop

@@ -10,8 +10,8 @@
       #sansSerif = [ "Terminus" "Terminus (TTF)" "monospace" ];
       #serif = [ "Terminus" "Terminus (TTF)" "monospace" ];
       monospace = ["Terminess Nerd Font Mono" ];
-      sansSerif = ["Terminess Nerd Font Mono)" ];
-      serif = ["Terminess Nerd Font Mono)" ];
+      sansSerif = ["Terminess Nerd Font Mono" ];
+      serif = ["Terminess Nerd Font Mono" ];
     };
     packages = with pkgs; [
       terminus_font
