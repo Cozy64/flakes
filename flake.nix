@@ -59,7 +59,7 @@ description = "Cozy's System";
         modules = [
           home-manager.nixosModules.default
           # Enable together with ./lanzaboote.nix after running `sbctl create-keys` and enrolling Secure Boot keys
-          #lanzaboote.nixosModules.lanzaboote
+          lanzaboote.nixosModules.lanzaboote
           nix-flatpak.nixosModules.nix-flatpak
           chaotic.nixosModules.default 
           /etc/nixos/hardware-configuration.nix
@@ -68,7 +68,7 @@ description = "Cozy's System";
           ./modules/flatpak.nix
           ./modules/pipewire.nix
           #./modules/ollama.nix
-          ./modules/intel/boot.nix
+          ./modules/intel/secureboot.nix
           ./modules/intel/cpu.nix
           ./modules/hypridle.nix
           ./modules/intel/gpu.nix
