@@ -21,7 +21,6 @@
     ];
     initrd.kernelModules = [ 
       "xe"
-      "i915"
       #"vfio_pci"
       #"vfio"
       #"vfio_iommu_type1"
