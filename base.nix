@@ -42,7 +42,6 @@ in
       #chromium
       #libreoffice-fresh
       uv
-      lxqt.lxqt-policykit 
       warehouse
       github-desktop
       flutter

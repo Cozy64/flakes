@@ -6,7 +6,7 @@ description = "Cozy's System";
     #hyprland.url = "github:hyprwm/Hyprland";
     stablepkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     unstablepkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    localpkgs.url = "path:/home/cozy/nixpkgs";
+    #localpkgs.url = "path:/home/cozy/nixpkgs";
     #nixpkgs.url = "github:NixOS/nixpkgs/master";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
@@ -42,7 +42,7 @@ description = "Cozy's System";
     #};
   };
 
-  outputs = { nix-flatpak, localpkgs, chaotic, nixpkgs, gitpkgs, unstablepkgs, stablepkgs, home-manager, lanzaboote , ... }@inputs:
+  outputs = { nix-flatpak,  chaotic, nixpkgs, gitpkgs, unstablepkgs, stablepkgs, home-manager, lanzaboote , ... }@inputs:
     let
       system = "x86_64-linux"; # set your arch here, or use builtins.currentSystem
       stablePkgs = import stablepkgs { inherit system; };
@@ -58,7 +58,6 @@ description = "Cozy's System";
         specialArgs = { inherit unstablePkgs inputs gitPkgs stablePkgs ; };
         modules = [
           home-manager.nixosModules.default
-          # Enable together with ./lanzaboote.nix after running `sbctl create-keys` and enrolling Secure Boot keys
           lanzaboote.nixosModules.lanzaboote
           nix-flatpak.nixosModules.nix-flatpak
           chaotic.nixosModules.default 

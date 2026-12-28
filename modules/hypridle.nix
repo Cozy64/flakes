@@ -6,7 +6,7 @@
         enable = true;
         settings = {
           general = {
-            after_sleep_cmd = "hyprctl dispatch dpms on";
+            after_sleep_cmd = "hyprctl eval 'hl.dsp.dpms(\"on\")'";
           };
 
           listener = [
@@ -17,8 +17,8 @@
             #}
             {
               timeout = 60;
-              on-timeout = "systemd-ac-power || hyprctl dispatch dpms off";
-              on-resume = "hyprctl dispatch dpms on";
+              on-timeout = "systemd-ac-power || hyprctl eval 'hl.dsp.dpms(\"off\")'";
+              on-resume = "hyprctl eval 'hl.dsp.dpms(\"on\")'";
             }
             {
               timeout = 240; 

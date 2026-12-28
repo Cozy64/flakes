@@ -9,6 +9,12 @@
   services.flatpak.update.auto.enable = true;
   services.flatpak.uninstallUnmanaged = true;
   services.flatpak.update.onActivation = true;
+
+  # Wait for network-online so nix-flatpak doesn't fail before Wi-Fi connects at boot
+  systemd.services.flatpak-managed-install = {
+    after = [ "network-online.target" ];
+    wants = [ "network-online.target" ];
+  };
   services.flatpak.overrides.settings = {
     global = {
       # Force Wayland by default
