@@ -39,7 +39,8 @@
 			  WIFI_PWR_ON_BAT="off"; #no powersave for wifi
 			  WIFI_PWR_ON_SAV="off"; #no powersave for wifi
 			  WOL_DISABLE="Y";
-			  USB_AUTOSUSPEND=1;
+			  USB_AUTOSUSPEND=0;
+			  USB_EXCLUDE_BTUSB=1;
 
 			  START_CHARGE_THRESH_BAT0=75;
 			  STOP_CHARGE_THRESH_BAT0=80;
