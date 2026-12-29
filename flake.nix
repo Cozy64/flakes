@@ -94,10 +94,6 @@ description = "Cozy's System";
 
 
             networking.hostName = "sky";
-            # Prevent RTL8851BE Wi-Fi from entering unrecoverable D3cold on suspend without disabling PCIe PM globally
-            systemd.tmpfiles.rules = [
-              "w /sys/bus/pci/devices/0000:02:00.0/d3cold_allowed - - - - 0"
-            ];
             environment.systemPackages = [
 
             ];
