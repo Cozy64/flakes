@@ -94,6 +94,11 @@ description = "Cozy's System";
 
 
             networking.hostName = "sky";
+            # Disable D3cold on RTL8851BE Wi-Fi (10ec:b851) and its parent PCIe Root Port #5 (8086:e43c)
+            services.udev.extraRules = ''
+              ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x10ec", ATTR{device}=="0xb851", ATTR{d3cold_allowed}="0"
+              ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x8086", ATTR{device}=="0xe43c", ATTR{d3cold_allowed}="0"
+            '';
             environment.systemPackages = [
 
             ];

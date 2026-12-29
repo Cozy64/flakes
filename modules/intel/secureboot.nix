@@ -14,7 +14,7 @@
       #"vfio" 
       #"vfio_iommu_type1" 
       #"intel_iommu=on"
-      "pcie_port_pm=off"
+      #"pcie_port_pm=off"
       "fbcon=font:TER8x16" 
       "default_hugepagesz=2M" 
       "hugepagesz=1G" 
