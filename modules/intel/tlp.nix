@@ -3,7 +3,7 @@
 
 
   services = {
-    
+
 		tlp = {
       pd.enable = true;
       #pd.package = pkgs.tlp-pd;
@@ -29,9 +29,9 @@
 			  #RUNTIME_PM_DISABLE = "01:00.0";
 
 			  RUNTIME_PM_ON_AC="on";
-			  RUNTIME_PM_ON_BAT="auto"; 
+			  RUNTIME_PM_ON_BAT="auto";
 			  RUNTIME_PM_ON_SAV="auto";
-			  PCIE_ASPM_ON_AC="default";
+			  PCIE_ASPM_ON_AC="performance";
 			  PCIE_ASPM_ON_BAT="powersupersave";
 			  PCIE_ASPM_ON_SAV="powersupersave";
 
@@ -64,7 +64,7 @@
 			  CPU_BOOST_ON_SAV=0;
 
 
-        #CPU_SCALING_MIN_FREQ_ON_AC=0; manual freq change might break things 
+        #CPU_SCALING_MIN_FREQ_ON_AC=0; manual freq change might break things
 				#CPU_SCALING_MAX_FREQ_ON_AC=9999999;
 				#CPU_SCALING_MIN_FREQ_ON_BAT=0;
         INTEL_GPU_POWER_PROFILE_ON_AC="base";
@@ -76,15 +76,15 @@
 				#INTEL_GPU_MAX_FREQ_ON_BAT=0;
 				#INTEL_GPU_BOOST_FREQ_ON_AC=0;
 				#INTEL_GPU_BOOST_FREQ_ON_BAT=0;
-				CPU_HWP_DYN_BOOST_ON_AC=1; 
-				CPU_HWP_DYN_BOOST_ON_BAT=0; 
-				CPU_HWP_DYN_BOOST_ON_SAV=0; 
-				CPU_MIN_PERF_ON_AC=0; 
-				CPU_MAX_PERF_ON_AC=100; 
-				#CPU_MIN_PERF_ON_BAT=0; 
-				#CPU_MAX_PERF_ON_BAT=20; 
-				#CPU_MIN_PERF_ON_SAV=0; 
-				#CPU_MAX_PERF_ON_SAV=20; 
+				CPU_HWP_DYN_BOOST_ON_AC=1;
+				CPU_HWP_DYN_BOOST_ON_BAT=0;
+				CPU_HWP_DYN_BOOST_ON_SAV=0;
+				CPU_MIN_PERF_ON_AC=0;
+				CPU_MAX_PERF_ON_AC=100;
+				#CPU_MIN_PERF_ON_BAT=0;
+				#CPU_MAX_PERF_ON_BAT=20;
+				#CPU_MIN_PERF_ON_SAV=0;
+				#CPU_MAX_PERF_ON_SAV=20;
 
 			};
 		};
@@ -92,4 +92,3 @@
   };
 
 }
-

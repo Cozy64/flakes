@@ -15,7 +15,7 @@ hl.monitor({
     mode = "preferred",
     position = "auto",
     scale = 1,
-    vrr = 0,
+    vrr = 1,
 })
 
 -- Alternative monitor configuration:
@@ -139,6 +139,16 @@ hl.config({
         disable_hyprland_logo = true,
         enable_anr_dialog = false,
         render_unfocused_fps = 1,
+        vrr = 1,
+    },
+
+
+-- ============================================================================
+-- RENDER
+-- ============================================================================
+
+    render = {
+        direct_scanout = 1,
     },
 
 
